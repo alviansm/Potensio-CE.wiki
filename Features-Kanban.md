@@ -62,5 +62,5 @@ It helps organize tasks visually and manage workflows with ease.
 💡 *The Kanban feature is still evolving. Feedback and suggestions are welcome to make it more powerful and intuitive.*
 
 ## Related Links
-- [Features Overview](Features.md)  
+- [Features Overview](Features)  
 - [Report an Issue](https://github.com/alviansm/Potensio-CE/issues) 

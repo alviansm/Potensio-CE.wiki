@@ -8,7 +8,7 @@ It currently includes:
 - **Pomodoro Timer** – stay focused using the Pomodoro technique.  
 - **Kanban Board** – manage tasks visually.  
 
-👉 [Getting Started](Getting-Started) | [Features](Features) | [Contributing](Contributing)
+👉 [Getting Started](Getting-Started) | [Features](Features)
 
 ## Potensio CE In-Action
 

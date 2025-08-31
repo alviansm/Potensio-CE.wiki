@@ -43,5 +43,5 @@ The Pomodoro timer helps you stay focused and productive by breaking work into t
 💡 *The Pomodoro timer is designed to complement the Kanban board, giving you both task management and focus management in one place.*
 
 ## Related Links
-- [Features Overview](Features.md)  
+- [Features Overview](Features)  
 - [Report an Issue](https://github.com/alviansm/Potensio-CE/issues) 

@@ -12,7 +12,7 @@ Some action (via Buttons in Ribbon):
 
 **Beware:** We've implemented check if the file is important and naturally OS should not allow important files or directories, but avoid staging OS-critical files.
 
-**Note:** I usually copy-paste or cut files first prior staging them. Paste files will automatically update the staged file directory. We could cross-check this via context menu, by right click the staged files item, then open in explorer.
+**Note:** Paste files will automatically update the staged file directory. We could cross-check this via context menu, by right click the staged files item, then open in explorer.
 
 ![Screenshot of File Staging UI](assets/snapshot-fileStaging-rightClick.png)
 
@@ -45,5 +45,5 @@ A: Staged files are cleared since for now, it's non-presistent data.
 ---
 
 ## Related Links
-- [Features Overview](Features.md)  
+- [Features Overview](Features)  
 - [Report an Issue](https://github.com/alviansm/Potensio-CE/issues)  

@@ -10,15 +10,15 @@ Your feedback will help shape the future of PotensioApp. 🚀
 
 ## Available Features
 
-### [File Staging](Features-File-Staging.md)
+### [File Staging](Features-File-Staging)
 Organize and stage files before committing.  
 This feature helps you group, prepare, and track files efficiently before further action.  
 
-### [Pomodoro Timer](Features-Pomodoro.md)
+### [Pomodoro Timer](Features-Pomodoro)
 Stay focused and improve productivity using the Pomodoro technique.  
 Work in timed sessions, take breaks, and maintain consistent progress.  
 
-### [Kanban Board](Features-Kanban.md)
+### [Kanban Board](Features-Kanban)
 Manage tasks visually with a Kanban-style workflow.  
 Move tasks across columns (e.g., Todo, In Progress, Done) to track progress easily.  
 
