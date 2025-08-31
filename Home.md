@@ -12,27 +12,15 @@ It currently includes:
 
 ## Potensio CE In-Action
 
-<div style="display:flex; gap:10px;">
-  <div>
-    <img src="assets/snapshot-fileStaging.png" width="300"/>
-    <p align="center"><em>File Staging</em></p>
-  </div>
-  <div>
-    <img src="assets/snapshot-pomodoro.png" width="300"/>
-    <p align="center"><em>Pomodoro Timer</em></p>
-  </div>
-</div>
+| File Staging | Pomodoro Timer |
+|--------------|----------------|
+| <img src="assets/snapshot-fileStaging.png" width="300"/> | <img src="assets/snapshot-pomodoro.png" width="300"/> |
+| *File Staging* | *Pomodoro Timer* |
 
-<div style="display:flex; gap:10px;">
-  <div>
-    <img src="assets/snapshot-kanban.png" width="300"/>
-    <p align="center"><em>Kanban</em></p>
-  </div>
-  <div>
-    <img src="assets/snapshot-settings.png" width="300"/>
-    <p align="center"><em>Settings</em></p>
-  </div>
-</div>
+| Kanban | Settings |
+|--------|----------|
+| <img src="assets/snapshot-kanban.png" width="300"/> | <img src="assets/snapshot-settings.png" width="300"/> |
+| *Kanban* | *Settings* |
 
 
 ## Supported Device
